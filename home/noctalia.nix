@@ -43,7 +43,7 @@ in {
         templates = {
           enable_community_templates = true;
 
-          community_ids = ["pywalfox"];
+          community_ids = ["pywalfox" "discord"];
 
           user = {
             kitty =

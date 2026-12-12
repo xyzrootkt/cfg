@@ -3,9 +3,9 @@
     enable = true;
 
     shellAliases = {
-      ls = "eza --icons";
-      ll = "eza -lah --icons --git";
-      tree = "eza --tree --icons";
+      ls = "lsd";
+      ll = "lsd -lah --git";
+      tree = "lsd --tree --icons";
       cat = "bat";
       grep = "rg";
 
@@ -134,10 +134,8 @@
   };
 
   programs.bat.enable = true;
-  programs.eza.enable = true;
+  programs.lsd.enable = true;
 
-  # ripgrep/fd/jq/btop/... come from modules/system/development.nix,
-  # fzf/zoxide/bat/eza/delta/fastfetch from their programs.* modules.
   home.packages = with pkgs; [
     duf
     dust
