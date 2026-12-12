@@ -1,8 +1,4 @@
-{...}:
-# Showcase rice: fastfetch "box" fetch, cava visualizer and floating
-# windows for both (rules + binds live in niri.nix:
-# SUPER+C = cava, SUPER+SHIFT+F = fetch).
-{
+{...}: {
   programs.fastfetch = {
     enable = true;
     settings = {

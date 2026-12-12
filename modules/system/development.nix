@@ -63,6 +63,7 @@
     ripgrep
     fd
     lsd
+    yazi
     bat
     jq
     file
