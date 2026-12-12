@@ -3,8 +3,8 @@
     enable = true;
 
     shellAliases = {
-      ls = "lsd";
-      ll = "lsd -lah --git";
+      # ls = "lsd";
+      # ll = "lsd -lah --git";
       tree = "lsd --tree --icons";
       cat = "bat";
       grep = "rg";

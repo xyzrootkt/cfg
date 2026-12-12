@@ -62,7 +62,7 @@
     fzf
     ripgrep
     fd
-    eza
+    lsd
     bat
     jq
     file
