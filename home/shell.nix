@@ -3,8 +3,6 @@
     enable = true;
 
     shellAliases = {
-      # ls = "lsd";
-      # ll = "lsd -lah --git";
       tree = "lsd --tree --icons";
       cat = "bat";
       grep = "rg";
@@ -134,7 +132,10 @@
   };
 
   programs.bat.enable = true;
-  programs.lsd.enable = true;
+  programs.lsd = {
+    enable = true;
+    enableFishIntegration = true;
+  };
 
   home.packages = with pkgs; [
     duf

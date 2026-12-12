@@ -1,9 +1,4 @@
 {pkgs, ...}: {
-  # niri replaces the previous GNOME/GDM session.
-  services.xserver.enable = false;
-  services.displayManager.gdm.enable = false;
-  services.desktopManager.gnome.enable = false;
-
   services.greetd = {
     enable = true;
     settings.default_session = {
