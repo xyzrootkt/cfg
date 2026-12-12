@@ -1,0 +1,125 @@
+/* Flat minimal bar – Catppuccin Mocha */
+@define-color crust    #11111b;
+@define-color base     #1e1e2e;
+@define-color surface1 #45475a;
+@define-color overlay0 #6c7086;
+@define-color text     #cdd6f4;
+@define-color sky      #89dceb;
+@define-color mauve    #cba6f7;
+@define-color red      #f38ba8;
+@define-color yellow   #f9e2af;
+@define-color green    #a6e3a1;
+@define-color lavender #b4befe;
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar {
+    background: alpha(@crust, 0.93);
+    color: @text;
+    border-radius: 6px;
+}
+
+tooltip {
+    background: @base;
+    border: 1px solid @surface1;
+    border-radius: 8px;
+}
+tooltip label { color: @text; }
+
+/* ---------- left ---------- */
+
+#custom-logo {
+    color: @sky;
+    font-size: 17px;
+    padding: 0 18px 0 14px;
+}
+
+#workspaces {
+    padding: 0 10px;
+}
+
+/* workspaces rendered as little bars */
+#workspaces button {
+    padding: 0;
+    margin: 11px 2px;
+    min-width: 14px;
+    border-radius: 2px;
+    background: alpha(@sky, 0.55);
+    transition: all 200ms ease;
+}
+
+#workspaces button label {
+    font-size: 1px;
+    color: transparent;
+}
+
+#workspaces button.empty {
+    margin: 18px 2px 10px 2px;
+    background: alpha(@sky, 0.25);
+}
+
+#workspaces button.active {
+    min-width: 34px;
+    margin: 11px 2px;
+    background: @sky;
+}
+
+#workspaces button.urgent {
+    background: @red;
+}
+
+#workspaces button:hover {
+    background: @lavender;
+}
+
+/* ---------- center ---------- */
+
+#clock {
+    color: @text;
+    padding: 0 12px;
+}
+
+/* ---------- right ---------- */
+
+#pulseaudio, #memory, #cpu, #network, #battery, #tray {
+    color: @text;
+    padding: 0 9px;
+}
+
+#memory   { color: @sky; }
+#cpu      { color: @lavender; }
+#network  { color: @green; }
+#battery  { color: @yellow; }
+
+#pulseaudio.muted,
+#network.disconnected { color: @overlay0; }
+
+#battery.critical:not(.charging) { color: @red; }
+
+#tray > .needs-attention { -gtk-icon-effect: highlight; }
+
+#custom-power {
+    color: @red;
+    font-size: 15px;
+    padding: 0 14px 0 10px;
+}
+
+#custom-power:hover,
+#custom-logo:hover { color: @mauve; }
+
+menu {
+    background: @base;
+    border: 1px solid @surface1;
+    border-radius: 8px;
+}
+menu menuitem { color: @text; padding: 4px 8px; }
+menu menuitem:hover { background: alpha(@mauve, 0.2); }

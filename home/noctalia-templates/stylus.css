@@ -1,0 +1,270 @@
+
+:root {
+  color-scheme: dark;
+
+  --nt-bg: {{ colors.surface.default.hex }};
+  --nt-bg-low: {{ colors.surface_container_low.default.hex }};
+  --nt-bg: {{ colors.surface.default.hex }};
+  --nt-surface: {{ colors.surface_container.default.hex }};
+  --nt-surface-high: {{ colors.surface_container_high.default.hex }};
+  --nt-surface-highest: {{ colors.surface_container_highest.default.hex }};
+  --nt-fg: {{ colors.on_surface.default.hex }};
+  --nt-muted: {{ colors.on_surface_variant.default.hex }};
+  --nt-accent: {{ colors.primary.default.hex }};
+  --nt-accent-bg: {{ colors.primary_container.default.hex }};
+  --nt-accent-fg: {{ colors.on_primary_container.default.hex }};
+  --nt-border: {{ colors.outline_variant.default.hex }};
+  --nt-error: {{ colors.error.default.hex }};
+  --nt-success: {{ colors.tertiary.default.hex }};
+}
+
+@-moz-document
+  domain("duckduckgo.com"),
+  domain("github.com"),
+  domain("gitlab.com"),
+  domain("codeberg.org"),
+  domain("chatgpt.com"),
+  domain("claude.ai"),
+  domain("youtube.com"),
+  domain("music.youtube.com"),
+  domain("reddit.com"),
+  domain("old.reddit.com"),
+  domain("discord.com"),
+  domain("discordapp.com"),
+  domain("stackoverflow.com"),
+  domain("stackexchange.com"),
+  domain("wikipedia.org"),
+  domain("google.com"),
+  domain("search.brave.com"),
+  domain("startpage.com"),
+  domain("perplexity.ai"),
+  domain("npmjs.com"),
+  domain("crates.io"),
+  domain("docs.rs"),
+  domain("developer.mozilla.org"),
+  domain("archlinux.org"),
+  domain("nixos.org"),
+  domain("wiki.nixos.org"),
+  domain("rust-lang.org"),
+  domain("learn.microsoft.com"),
+  domain("spotify.com"),
+  domain("news.ycombinator.com"),
+  domain("proton.me"),
+  domain("figma.com"),
+  domain("linear.app"),
+  domain("vercel.com"),
+  domain("netlify.com"),
+  domain("w3schools.com"),
+  domain("dev.to"),
+  domain("hashnode.com"),
+  domain("medium.com"),
+  domain("twitch.tv"),
+  domain("kick.com"),
+  domain("pinterest.com"),
+  domain("unsplash.com"),
+  domain("unsplash.it"),
+  domain("chat.deepseek.com"),
+  domain("gemini.google.com"),
+  domain("copilot.microsoft.com") {
+
+  :root {
+    color-scheme: dark !important;
+    --background: var(--nt-bg);
+    --foreground: var(--nt-fg);
+  }
+
+  html,
+  body {
+    background-color: var(--nt-bg) !important;
+    color: var(--nt-fg) !important;
+  }
+
+  main,
+  nav,
+  aside,
+  footer,
+  header,
+  section,
+  article {
+    border-color: var(--nt-border);
+  }
+
+  input,
+  textarea,
+  select,
+  [contenteditable="true"] {
+    background-color: var(--nt-surface) !important;
+    color: var(--nt-fg) !important;
+    border-color: var(--nt-border) !important;
+    accent-color: var(--nt-accent);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--nt-muted) !important;
+  }
+
+  button,
+  [role="button"] {
+    border-color: var(--nt-border);
+  }
+
+  a {
+    color: var(--nt-accent);
+  }
+
+  a:hover {
+    color: var(--nt-accent-fg);
+  }
+
+  hr,
+  [role="separator"] {
+    border-color: var(--nt-border) !important;
+  }
+
+  ::selection {
+    background: var(--nt-accent-bg) !important;
+    color: var(--nt-accent-fg) !important;
+  }
+
+  * {
+    scrollbar-color: var(--nt-surface-high) var(--nt-bg);
+  }
+
+  /* GitHub */
+  .AppHeader,
+  .Header,
+  .application-main,
+  .Box,
+  .markdown-body,
+  .flash,
+  .comment-body,
+  .discussion-timeline-actions {
+    border-color: var(--nt-border) !important;
+  }
+
+  .color-bg-default,
+  .color-bg-subtle,
+  .color-bg-inset {
+    background-color: var(--nt-surface) !important;
+  }
+
+  .color-fg-default {
+    color: var(--nt-fg) !important;
+  }
+
+  .color-fg-muted {
+    color: var(--nt-muted) !important;
+  }
+
+  .btn-primary,
+  .Button--primary {
+    background-color: var(--nt-accent) !important;
+    color: var(--nt-accent-fg) !important;
+    border-color: var(--nt-accent) !important;
+  }
+
+  /* DuckDuckGo */
+  .searchbox_input,
+  .searchbox,
+  .tile,
+  .result,
+  .results {
+    border-color: var(--nt-border) !important;
+  }
+
+  /* YouTube */
+  ytd-app,
+  #content,
+  ytd-masthead,
+  #masthead-container,
+  ytd-mini-guide-renderer,
+  ytd-guide-renderer,
+  ytd-watch-flexy,
+  ytd-browse {
+    background-color: var(--nt-bg) !important;
+  }
+
+  ytd-rich-item-renderer,
+  ytd-video-renderer,
+  ytd-compact-video-renderer,
+  ytd-comment-thread-renderer {
+    background-color: transparent !important;
+  }
+
+  /* ChatGPT */
+  #__next,
+  [data-testid="conversation-turn"],
+  main {
+    border-color: var(--nt-border);
+  }
+
+  /* Claude */
+  . ProseMirror,
+  [contenteditable="true"] {
+    caret-color: var(--nt-accent);
+  }
+
+  /* Reddit */
+  shreddit-app,
+  shreddit-feed,
+  shreddit-post,
+  faceplate-batch {
+    background-color: var(--nt-bg) !important;
+    border-color: var(--nt-border) !important;
+  }
+
+  /* Discord */
+  .appMount,
+  .app-2CXKsg,
+  .container-1eFtFS,
+  .sidebar-1tnWFu,
+  .chatContent-3KubbW {
+    background-color: var(--nt-bg) !important;
+  }
+
+  /* Stack Overflow */
+  .s-post-summary,
+  .s-card,
+  .question,
+  .answer,
+  .post-layout {
+    background-color: var(--nt-surface) !important;
+    border-color: var(--nt-border) !important;
+  }
+
+  /* Google */
+  .RNNXgb,
+  .aajZCb,
+  .MjjYud {
+    background-color: var(--nt-surface) !important;
+    border-color: var(--nt-border) !important;
+  }
+
+  /* Generic cards and popups */
+  [role="dialog"],
+  [role="menu"],
+  [role="listbox"],
+  [role="tooltip"],
+  [data-radix-popper-content-wrapper] > *,
+  .popover,
+  .dropdown-menu,
+  .modal-content {
+    background-color: var(--nt-surface) !important;
+    color: var(--nt-fg) !important;
+    border-color: var(--nt-border) !important;
+  }
+
+  /* Tables */
+  table,
+  th,
+  td {
+    border-color: var(--nt-border) !important;
+  }
+
+  /* Focus */
+  :focus-visible {
+    outline-color: var(--nt-accent) !important;
+  }
+}
+

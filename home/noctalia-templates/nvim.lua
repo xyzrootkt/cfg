@@ -1,0 +1,15 @@
+return {
+	bg = "{{ colors.surface.default.hex }}",
+	bg_alt = "{{ colors.surface_container.default.hex }}",
+	bg_hi = "{{ colors.surface_container_high.default.hex }}",
+	fg = "{{ colors.on_surface.default.hex }}",
+	fg_dim = "{{ colors.on_surface_variant.default.hex }}",
+	muted = "{{ colors.outline.default.hex }}",
+	border = "{{ colors.outline_variant.default.hex }}",
+	accent = "{{ colors.primary.default.hex }}",
+	on_accent = "{{ colors.on_primary.default.hex }}",
+	secondary = "{{ colors.secondary.default.hex }}",
+	tertiary = "{{ colors.tertiary.default.hex }}",
+	error = "{{ colors.error.default.hex }}",
+	selection = "{{ colors.primary_container.default.hex }}",
+}

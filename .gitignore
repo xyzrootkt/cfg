@@ -1,0 +1,5 @@
+result
+result-*
+*.backup
+*.hm-backup
+.direnv/
