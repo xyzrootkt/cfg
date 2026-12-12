@@ -23,6 +23,9 @@ in {
     include=~/.config/mpv/noctalia.conf
   '';
 
+  xdg.configFile."noctalia/assets/nixos.svg".source =
+    ../assets/nixos.svg;
+
   programs.noctalia = {
     enable = true;
     systemd.enable = true;
@@ -100,19 +103,26 @@ in {
 
       bar.default = {
         position = "top";
-        thickness = 36;
-        background_opacity = 0.85;
+        display_mode = "always_visible";
+        floating = true;
+        margin = 8;
+        spacing = 6;
+        outer_spacing = 4;
+        thickness = 38;
+
+        background_opacity = 0.0;
         compositor_blur = true;
-        radius = 12;
+        radius = 14;
         shadow = true;
 
         capsule = true;
         capsule_fill = "surface_container";
-        capsule_opacity = 0.9;
+        capsule_opacity = 0.92;
         capsule_border = "outline_variant";
         capsule_border_width = 1.0;
 
         start = [
+          "control-center"
           "launcher"
           "workspaces"
         ];
@@ -131,7 +141,6 @@ in {
           "volume"
           "brightness"
           "battery"
-          "control-center"
         ];
       };
 

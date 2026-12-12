@@ -1,6 +1,10 @@
-# NixOS Configuration
+<img src="./assets/nixos.svg" align="left" width="120" />
+
+# rootkt's NixOS Configuration
 
 My personal NixOS setup, managed with Nix Flakes, Home Manager and nh. Uses Lix as the Nix implementation.
+
+<br clear="left" />
 
 ## Desktop
 
