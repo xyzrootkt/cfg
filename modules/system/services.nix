@@ -12,6 +12,5 @@
     443
   ];
 
-  services.ollama.enable = true;
   services.tailscale.enable = true;
 }

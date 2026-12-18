@@ -35,7 +35,12 @@
     mtools
     dosfstools
 
+    gleam
+    beamPackages.erlang
+    rebar3
+
     gh
+    forgejo-cli
     git-lfs
 
     docker-compose
@@ -77,6 +82,8 @@
 
     platformio
     cisco-packet-tracer_9
+
+    antigravity
   ];
 
   services.udev.packages = [pkgs.platformio-core.udev];

@@ -3,7 +3,7 @@
     enable = true;
 
     shellAliases = {
-      tree = "lsd --tree --icons";
+      tree = "lsd --tree";
       cat = "bat";
       grep = "rg";
 
@@ -24,6 +24,7 @@
       nd = "nix develop";
       nb = "nix build";
       nr = "nix run";
+      fjc = "fj --host codeberg.org";
 
       ff = "fastfetch";
 

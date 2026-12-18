@@ -108,5 +108,6 @@
     alejandra
     statix
     deadnix
+    cachix
   ];
 }

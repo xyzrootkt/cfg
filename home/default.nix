@@ -24,6 +24,34 @@
     XDG_CONFIG_HOME = "$HOME/.config";
   };
 
+  xdg.mimeApps = {
+    enable = true;
+
+    defaultApplications = {
+      # Browser
+      "text/html" = "firefox.desktop";
+      "x-scheme-handler/http" = "firefox.desktop";
+      "x-scheme-handler/https" = "firefox.desktop";
+      "x-scheme-handler/about" = "firefox.desktop";
+      "x-scheme-handler/unknown" = "firefox.desktop";
+
+      # Video / audio
+      "video/mp4" = "mpv.desktop";
+      "video/webm" = "mpv.desktop";
+      "video/x-matroska" = "mpv.desktop";
+      "video/quicktime" = "mpv.desktop";
+      "audio/mpeg" = "mpv.desktop";
+      "audio/flac" = "mpv.desktop";
+      "audio/ogg" = "mpv.desktop";
+
+      # File manager
+      "inode/directory" = "org.kde.dolphin.desktop";
+
+      # Terminal
+      "x-scheme-handler/terminal" = "kitty.desktop";
+    };
+  };
+
   systemd.user.tmpfiles.rules = [
     "d %h/Pictures/Wallpapers - - - -"
     "d %h/Pictures/Screenshots - - - -"

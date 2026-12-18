@@ -27,6 +27,17 @@ My personal NixOS setup, managed with Nix Flakes, Home Manager and nh. Uses Lix 
 - Custom Noctalia templates and plugins
 - Declarative system and user configuration
 
+## Local web stack
+
+Apache, PHP, MariaDB and phpMyAdmin, started on demand:
+
+```bash
+xampp start   # also: stop, restart, status, logs
+```
+
+- Site: http://localhost (files in `/srv/http`)
+- phpMyAdmin: http://localhost/phpmyadmin (user `dev`, password `dev`, local only)
+
 ## Hardware
 
 - MSI Thin 15 B12UC

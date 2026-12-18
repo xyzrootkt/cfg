@@ -57,7 +57,9 @@ in {
 
             nvim =
               tpl "nvim.lua"
-              "$XDG_DATA_HOME/noctalia/nvim.lua" {};
+              "$XDG_DATA_HOME/noctalia/nvim.lua" {
+                post_hook = "pkill -USR1 -x nvim";
+              };
 
             gtk3 =
               tpl "gtk3.css"

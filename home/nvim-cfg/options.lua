@@ -1,0 +1,51 @@
+vim.g.mapleader = " "
+vim.g.maplocalleader = " "
+
+local o = vim.opt
+o.number = true
+o.relativenumber = true
+o.signcolumn = "yes"
+o.cursorline = true
+o.scrolloff = 8
+o.sidescrolloff = 8
+o.wrap = false
+o.splitright = true
+o.splitbelow = true
+o.ignorecase = true
+o.smartcase = true
+o.inccommand = "split"
+o.undofile = true
+o.swapfile = false
+o.updatetime = 250
+o.timeoutlen = 400
+o.clipboard = "unnamedplus"
+o.mouse = "a"
+o.termguicolors = true
+o.showmode = false
+o.laststatus = 3
+o.expandtab = true
+o.shiftwidth = 4
+o.tabstop = 4
+o.smartindent = true
+o.list = true
+o.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
+o.fillchars = { eob = " ", fold = " ", foldopen = "-", foldclose = "+", foldsep = " " }
+o.winborder = "rounded"
+o.pumheight = 12
+o.confirm = true
+o.foldcolumn = "0"
+o.foldlevel = 99
+o.foldlevelstart = 99
+o.foldenable = true
+o.sessionoptions = { "buffers", "curdir", "tabpages", "winsize", "help", "globals", "folds" }
+o.breakindent = true
+o.shiftround = true
+o.splitkeep = "screen"
+o.conceallevel = 2
+o.jumpoptions = "view"
+o.virtualedit = "block"
+o.ttimeoutlen = 10
+o.wildmode = "longest:full,full"
+o.grepprg = "rg --vimgrep --smart-case"
+o.grepformat = "%f:%l:%c:%m"
+o.shortmess:append({ W = true, I = true, c = true, C = true })
